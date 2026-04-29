@@ -1,0 +1,37 @@
+{
+  "type": "complexity-thresholds",
+  "rules": [
+    {
+      "id": "ct-001",
+      "threshold": 10,
+      "entity": "function",
+      "metric": "cyclomatic",
+      "message": "Function cyclomatic complexity exceeds threshold (10)",
+      "severity": "error"
+    },
+    {
+      "id": "ct-002",
+      "threshold": 50,
+      "entity": "function",
+      "metric": "lines",
+      "message": "Function exceeds 50 lines",
+      "severity": "warning"
+    },
+    {
+      "id": "ct-003",
+      "threshold": 300,
+      "entity": "file",
+      "metric": "lines",
+      "message": "File exceeds 300 lines",
+      "severity": "warning"
+    },
+    {
+      "id": "ct-004",
+      "threshold": 5,
+      "entity": "class",
+      "metric": "methods",
+      "message": "Class has more than 5 methods, consider splitting",
+      "severity": "info"
+    }
+  ]
+}

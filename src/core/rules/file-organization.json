@@ -1,0 +1,26 @@
+{
+  "type": "file-organization",
+  "rules": [
+    {
+      "id": "fo-001",
+      "pattern": "^(components|hooks|utils|types|api|services)/",
+      "entity": "file",
+      "message": "Files must be organized into feature directories",
+      "severity": "error"
+    },
+    {
+      "id": "fo-002",
+      "pattern": "\\.(test|spec)\\.(ts|tsx|js|jsx)$",
+      "entity": "file",
+      "message": "Test files must be co-located with source files",
+      "severity": "warning"
+    },
+    {
+      "id": "fo-003",
+      "pattern": "index\\.(ts|tsx|js|jsx)$",
+      "entity": "file",
+      "message": "Index files should only be used for barrel exports",
+      "severity": "info"
+    }
+  ]
+}

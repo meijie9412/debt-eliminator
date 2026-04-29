@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"rtk npm run build 2>&1\",\"timeout\":60000,\"description\":\"构建\"}",
+  "error": "Exit code 2\n> tsc\nsrc/cli/index.ts(143,9): error TS2322: Type '{ file: any; severity: any; }[]' is not assignable to type 'ArchitectureViolation[]'.\n  Type '{ file: any; severity: any; }' is missing the following properties from type 'ArchitectureViolation': rule, suggestion, type",
+  "timestamp": "2026-04-29T08:39:40.432Z",
+  "retry_count": 2
+}

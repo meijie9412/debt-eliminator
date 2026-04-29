@@ -1,0 +1,33 @@
+{
+  "type": "naming-conventions",
+  "rules": [
+    {
+      "id": "nc-001",
+      "pattern": "^[A-Z][a-zA-Z0-9]*$",
+      "entity": "class",
+      "message": "Class names must use PascalCase",
+      "severity": "error"
+    },
+    {
+      "id": "nc-002",
+      "pattern": "^[a-z][a-zA-Z0-9]*$",
+      "entity": "function",
+      "message": "Function names must use camelCase",
+      "severity": "warning"
+    },
+    {
+      "id": "nc-003",
+      "pattern": "^[A-Z][a-zA-Z0-9]*$",
+      "entity": "interface",
+      "message": "Interface names must use PascalCase",
+      "severity": "error"
+    },
+    {
+      "id": "nc-004",
+      "pattern": "^[A-Z_][A-Z0-9_]*$",
+      "entity": "constant",
+      "message": "Constant names must use UPPER_SNAKE_CASE",
+      "severity": "warning"
+    }
+  ]
+}

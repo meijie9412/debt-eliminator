@@ -1,0 +1,32 @@
+{
+  "name": "debt-eliminator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-powered technical debt elimination agent with multi-agent collaboration",
+  "bin": {
+    "debt-eliminator": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "lint": "eslint src --ext .ts",
+    "start": "node dist/cli.js",
+    "scan": "node dist/cli.js scan",
+    "analyze": "node dist/cli.js analyze",
+    "plan": "node dist/cli.js plan",
+    "execute": "node dist/cli.js execute",
+    "verify": "node dist/cli.js verify",
+    "run": "node dist/cli.js run"
+  },
+  "dependencies": {
+    "typescript": "^5.3.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "ast-grep": "^0.1.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0",
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0"
+  }
+}

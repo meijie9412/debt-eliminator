@@ -1,0 +1,29 @@
+{
+  "type": "dependency-rules",
+  "rules": [
+    {
+      "id": "dr-001",
+      "from": "api",
+      "to": "ui",
+      "direction": "forbidden",
+      "message": "API layer should not depend on UI layer",
+      "severity": "error"
+    },
+    {
+      "id": "dr-002",
+      "from": "core",
+      "to": "*",
+      "direction": "allowed",
+      "message": "Core module can depend on any module",
+      "severity": "info"
+    },
+    {
+      "id": "dr-003",
+      "pattern": "^(api|services)/.+\\.ts$",
+      "to": "node_modules",
+      "direction": "allowed",
+      "message": "External dependencies allowed in API/services layers",
+      "severity": "info"
+    }
+  ]
+}
